@@ -1,0 +1,1 @@
+:globe_with_meridians: [iotopentech.io](https://iotopentech.io/) | ![](https://github.com/rsms/twitter-icon/blob/master/twitter-icon-16.png)  [TTN MADRID](https://twitter.com/ttn_mad) - [IoTopenTech](https://twitter.com/IoTopenTech) | ![](https://github.com/burgyl/youtube-icon-link/blob/main/icon_16.png) [IoT Open Tech](https://www.youtube.com/channel/UCC5bRg8wlQKBCtSk8PKMueQ)
